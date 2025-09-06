@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU vs. GPU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-6xl mx-auto space-y-8">
+
+        <!-- Header Section -->
+        <header class="text-center bg-white p-8 rounded-2xl shadow-xl">
+            <h1 class="text-3xl sm:text-5xl font-bold text-gray-800 mb-2">CPU vs. GPU</h1>
+            <p class="text-md sm:text-xl text-gray-600">The brains and the visuals of your computer.</p>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- CPU Section -->
+            <div class="bg-red-200 text-gray-800 p-8 rounded-2xl shadow-lg flex flex-col justify-between transform transition-transform duration-300 hover:scale-105">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Central Processing Unit (CPU)</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        The CPU is the "brain" of the computer. It performs most of the general computing tasks, handling everything from running your operating system to executing applications. It is designed for sequential processing and logic.
+                    </p>
+                    
+                    <h3 class="text-2xl font-bold mt-6 mb-2">Measuring Parameters:</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 font-medium">
+                        <li>Clock Speed (GHz): The number of cycles the CPU can execute per second. Higher GHz generally means faster single-core performance.</li>
+                        <li>Cores: The number of individual processing units. More cores allow the CPU to perform multiple tasks simultaneously.</li>
+                        <li>Threads: A virtual core that can run a separate task. A CPU with more threads can handle more tasks at once.</li>
+                        <li>Cache: A small amount of super-fast memory on the CPU that stores frequently accessed data for quick retrieval.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GPU Section -->
+            <div class="bg-green-200 text-gray-800 p-8 rounded-2xl shadow-lg flex flex-col justify-between transform transition-transform duration-300 hover:scale-105">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Graphics Processing Unit (GPU)</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        The GPU is a specialized processor designed to rapidly render images, videos, and animations. Unlike the CPU, it is built for massive parallel processing, making it highly efficient for tasks that can be broken into many smaller, simultaneous computations.
+                    </p>
+                    
+                </div>
+            </div>
+
+            <!-- Comparison Table Section -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl lg:col-span-1">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Key Comparison</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left table-auto">
+                        <thead>
+                            <tr class="bg-gray-100 text-gray-600 uppercase text-sm leading-normal">
+                                <th class="py-3 px-6 text-left rounded-tl-lg">Feature</th>
+                                <th class="py-3 px-6 text-left">CPU</th>
+                                <th class="py-3 px-6 text-left rounded-tr-lg">GPU</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-600 text-sm font-light">
+                            <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 text-left">Main Function</td>
+                                <td class="py-3 px-6 text-left">General-purpose logic</td>
+                                <td class="py-3 px-6 text-left">Parallel processing</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 text-left">Cores</td>
+                                <td class="py-3 px-6 text-left">Fewer, very powerful cores</td>
+                                <td class="py-3 px-6 text-left">Thousands of smaller cores</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 text-left">Best for</td>
+                                <td class="py-3 px-6 text-left">Sequential tasks, OS, everyday apps</td>
+                                <td class="py-3 px-6 text-left">Gaming, video editing, AI</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="py-3 px-6 text-left">Analogy</td>
+                                <td class="py-3 px-6 text-left">A small group of experts</td>
+                                <td class="py-3 px-6 text-left">A large team of specialists</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+       
+    </div>
+</body>
+</html>
+

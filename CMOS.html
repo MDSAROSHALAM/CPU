@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Supply & CMOS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-5xl mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-lg border border-gray-200">
+
+        <!-- Title Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-2">Power Supply & CMOS</h1>
+            <p class="text-md sm:text-lg text-gray-600">Powering your PC from the inside out.</p>
+        </header>
+
+        <!-- Main Content Wrapper (Flex-based Layout) -->
+        <div class="flex flex-col lg:flex-row gap-8">
+            
+            <!-- PSU Section -->
+            <section class="lg:w-1/2 p-6 rounded-xl bg-gray-50 border border-gray-200">
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">The Power Supply Unit (PSU)</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    The PSU is a vital component that acts as the heart of your computer's power system. It converts the high-voltage alternating current (AC) from your wall socket into the stable, low-voltage direct current (DC) that all the internal components need to operate safely.
+                </p>
+                <div class="bg-gray-200 p-4 rounded-lg shadow-inner">
+                    <p class="font-bold text-gray-800 mb-2">Key Aspects:</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>
+                            Wattage: The total power output the PSU can deliver. A higher wattage is needed for more demanding components like powerful CPUs and GPUs.
+                        </li>
+                        <li>
+                            Efficiency: Measured by the 80 Plus certification (e.g., Bronze, Gold, Platinum). This rating indicates how effectively the PSU converts power, with higher ratings meaning less wasted energy as heat.
+                        </li>
+                        <li>
+                            Connectors: PSUs come with various connectors to power the motherboard, graphics card, CPU, and storage drives.
+                        </li>
+                    </ul>
+                </div>
+                 
+            </section>
+            
+            <!-- CMOS Section -->
+            <section class="lg:w-1/2 p-6 rounded-xl bg-gray-50 border border-gray-200">
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">The CMOS Battery</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    The CMOS (Complementary Metal-Oxide Semiconductor) battery is a small, replaceable, coin-shaped battery on the motherboard.  Its simple but crucial job is to provide power to a special chip that stores your computer's BIOS settings.
+                </p>
+                <div class="bg-gray-200 p-4 rounded-lg shadow-inner">
+                    <p class="font-bold text-gray-800 mb-2">What it Stores:</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>
+                            System Clock: Keeps track of the current date and time.
+                        </li>
+                        <li>
+                            BIOS Settings: Saves configurations for your boot order, hardware components, and other system-level preferences.
+                        </li>
+                        <li>
+                            Memory: The CMOS chip is a type of memory that requires a constant, low-level power source to retain its data.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+
+        
+
+    </div>
+</body>
+</html>

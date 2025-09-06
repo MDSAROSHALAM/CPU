@@ -1,160 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Understanding RAM</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Hardware Index</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
-      body {
-        font-family: "Inter", sans-serif;
-        background-color: #f3f4f6;
-      }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
     </style>
-  </head>
-  <body class="p-4 sm:p-8">
-    <div
-      class="max-w-4xl mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-lg border border-gray-200"
-    >
-      <!-- Title Section -->
-      <header class="text-center mb-8">
-        <h1 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-2">
-          Understanding RAM
-        </h1>
-        <p class="text-md sm:text-lg text-gray-600">
-          Your computer's short-term memory.
-        </p>
-      </header>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-4xl mx-auto space-y-8">
+        
+        <!-- Header -->
+        <header class="text-center bg-white p-8 rounded-2xl shadow-xl">
+            <h1 class="text-3xl sm:text-5xl font-bold text-gray-800 mb-2">Computer Components Guide</h1>
+            <p class="text-md sm:text-lg text-gray-600">Explore the different parts that make a computer.</p>
+        </header>
 
-      <!-- Main Content Section -->
-      <main>
-        <!-- What is RAM? -->
-        <section class="mb-8">
-          <h2 class="text-xl sm:text-2xl font-semibold text-gray-700 mb-3">
-            What is RAM?
-          </h2>
-          <p class="text-gray-700 leading-relaxed">
-            RAM, or Random Access Memory, is the computer's temporary storage
-            space. It holds data and program instructions that the CPU is
-            actively using. Think of it as your computer's short-term workspace
-            or desktop. The faster and bigger your RAM, the more efficiently
-            your computer can multitask and handle complex applications.
-          </p>
-        </section>
+        <!-- Navigation Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 
-        <!-- Key Characteristics -->
-        <section class="mb-8">
-          <h2 class="text-xl sm:text-2xl font-semibold text-gray-700 mb-4">
-            Key Characteristics
-          </h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <!-- Capacity Card -->
-            <div
-              class="bg-blue-50 p-5 rounded-lg border border-blue-200 text-center"
-            >
-              <p class="font-bold text-blue-700">Capacity</p>
-              <p class="text-gray-600 mt-1">
-                Measured in GB. More GB means more multitasking.
-              </p>
-            </div>
-            <!-- Speed Card -->
-            <div
-              class="bg-green-50 p-5 rounded-lg border border-green-200 text-center"
-            >
-              <p class="font-bold text-green-700">Speed</p>
-              <p class="text-gray-600 mt-1">
-                Measured in MHz. Higher MHz for faster data access.
-              </p>
-            </div>
-            <!-- Type Card -->
-            <div
-              class="bg-yellow-50 p-5 rounded-lg border border-yellow-200 text-center"
-            >
-              <p class="font-bold text-yellow-700">Type</p>
-              <p class="text-gray-600 mt-1">
-                DDR (Double Data Rate) is the standard. Most systems use DDR4 or
-                DDR5.
-              </p>
-            </div>
-            <!-- Volatility Card -->
-            <div
-              class="bg-red-50 p-5 rounded-lg border border-red-200 text-center"
-            >
-              <p class="font-bold text-red-700">Volatility</p>
-              <p class="text-gray-600 mt-1">
-                Data is lost when the power is turned off.
-              </p>
-            </div>
-          </div>
-        </section>
+            <!-- CPU & GPU Link -->
+            <a href="cpu.html" class="block">
+                <div class="bg-red-200 text-gray-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h2 class="text-xl font-bold mb-2">CPU & GPU</h2>
+                    <p class="text-sm text-gray-700">The brains and visuals of your computer.</p>
+                </div>
+            </a>
 
-        <!-- DDR4 vs. DDR5 Section -->
-        <section class="mb-8">
-          <h2 class="text-xl sm:text-2xl font-semibold text-gray-700 mb-3">
-            DDR4 vs. DDR5
-          </h2>
-          <p class="text-gray-700 leading-relaxed mb-4">
-            DDR5 is the newest generation of RAM, offering significant
-            improvements over DDR4.
-          </p>
-          <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
-            <li>
-              <strong>Higher Speeds:</strong> DDR5 starts at much higher base
-              speeds (4800 MHz) compared to DDR4 (2133 MHz), which allows for
-              faster data processing.
-            </li>
-            <li>
-              <strong>Increased Bandwidth:</strong> With a more efficient
-              architecture, DDR5 provides greater bandwidth, meaning it can
-              transfer more data at the same time. This is particularly
-              beneficial for high-performance computing, gaming, and content
-              creation.
-            </li>
-            <li>
-              <strong>Improved Power Efficiency:</strong> DDR5 operates at a
-              lower voltage, which reduces power consumption and heat
-              generation.
-            </li>
-          </ul>
-        </section>
+            <!-- RAM Link -->
+            <a href="ram.html" class="block">
+                <div class="bg-blue-200 text-gray-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h2 class="text-xl font-bold mb-2">RAM</h2>
+                    <p class="text-sm text-gray-700">Your computer's short-term memory.</p>
+                </div>
+            </a>
 
-        <!-- How RAM Works -->
-        <section class="mb-8">
-          <h2 class="text-xl sm:text-2xl font-semibold text-gray-700 mb-3">
-            How it Works
-          </h2>
-          <p class="text-gray-700 leading-relaxed mb-4">
-            RAM acts as a temporary buffer between your CPU and your long-term
-            storage (like an SSD or HDD). When you open an application, its
-            files are loaded from the slow storage drive into the fast RAM. The
-            CPU then works directly with the data in RAM.
-          </p>
-          <div class="flex flex-col items-center justify-center space-y-4">
-            <p class="text-gray-500 text-sm">
-              A visual representation of a RAM stick.
-            </p>
-            <div class="bg-gray-100 p-6 rounded-lg border border-gray-300">
-              <!-- Simplified visual representation -->
-              <div class="flex items-center space-x-4">
-                <span class="text-3xl">💻</span>
-                <span class="text-xl text-gray-500">→</span>
-                <span class="text-3xl">🗄</span>
-                <span class="text-xl text-gray-500">→</span>
-                <span class="text-3xl font-bold">🧠</span>
-              </div>
-              <p class="text-sm text-center mt-2 text-gray-600">
-                Storage Drive (🗄) ➡ RAM (🧠) ➡ CPU (💻)
-              </p>
-            </div>
-          </div>
-        </section>
-      </main>
+            <!-- Storage Link -->
+            <a href="HDD.html" class="block">
+                <div class="bg-indigo-200 text-gray-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h2 class="text-xl font-bold mb-2">Storage (HDD & SSD)</h2>
+                    <p class="text-sm text-gray-700">Permanent data storage.</p>
+                </div>
+            </a>
+            
+            <!-- Motherboard Link -->
+            <a href="MB.html" class="block">
+                <div class="bg-purple-200 text-gray-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h2 class="text-xl font-bold mb-2">Motherboard</h2>
+                    <p class="text-sm text-gray-700">The central nervous system of your PC.</p>
+                </div>
+            </a>
+            
+            <!-- PSU & CMOS Link -->
+            <a href="CMOS.html" class="block">
+                <div class="bg-gray-200 text-gray-800 p-6 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h2 class="text-xl font-bold mb-2">PSU & CMOS</h2>
+                    <p class="text-sm text-gray-700">Power and essential settings.</p>
+                </div>
+            </a>
+
+        </div>
+
     </div>
-  </body>
+</body>
 </html>
